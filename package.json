@@ -1,0 +1,27 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "devDependencies": {
+    "nuxt": "3.0.0-rc.11",
+    "sass": "^1.54.3",
+    "sass-loader": "^10.3.1",
+    "scrollmagic": "^2.0.8"
+  },
+  "peerDependencies": {
+    "sass": "^1.54.3",
+    "sass-loader": "10",
+    "scrollmagic": "^2.0.8"
+  },
+  "dependencies": {
+    "gsap": "^3.10.4",
+    "scrollmagic-plugin-gsap": "^1.0.4",
+    "scrollmagic-plugins": "^1.0.8",
+    "scrolltrigger": "^1.0.1",
+    "smooth-scrollbar": "^8.7.5"
+  }
+}
